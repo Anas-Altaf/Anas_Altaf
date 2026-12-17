@@ -1,0 +1,35 @@
+{
+  "name": "Anas Altaf - Flutter Developer Portfolio",
+  "short_name": "Anas Altaf Portfolio",
+  "description": "Professional Flutter Developer & React Native Expert specializing in cross-platform mobile apps and AI-powered solutions",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en-US",
+  "categories": ["business", "productivity", "developer-tools"],
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/ss/01.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "label": "Portfolio showcase of Flutter and React Native projects"
+    }
+  ]
+}

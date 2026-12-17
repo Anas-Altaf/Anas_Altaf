@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(grep -rn \"from ''lucide-react''\" /home/xit/Desktop/projects/my-portfolio/components/ --include=\"*.tsx\")",
+      "Bash(npm ls:*)"
+    ]
+  }
+}
