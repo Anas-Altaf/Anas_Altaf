@@ -10,12 +10,12 @@ export function VoiceSearchOptimization() {
       "@type": "WebSite",
       "name": "Anas Altaf Portfolio",
       "description": "Professional Flutter Developer & React Native Expert specializing in cross-platform mobile apps and AI-powered solutions",
-      "url": "https://yourdomain.com",
+      "url": "https://anasaltaf.dev",
       "potentialAction": {
         "@type": "SearchAction",
         "target": {
           "@type": "EntryPoint",
-          "urlTemplate": "https://yourdomain.com/search?q={search_term_string}"
+          "urlTemplate": "https://anasaltaf.dev/search?q={search_term_string}"
         },
         "query-input": "required name=search_term_string"
       },

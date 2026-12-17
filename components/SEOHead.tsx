@@ -58,7 +58,7 @@ export function SEOHead({
       <meta property="og:title" content={siteTitle} />
       <meta property="og:description" content={siteDescription} />
       <meta property="og:image" content={ogImage} />
-      <meta property="og:url" content={canonical || 'https://yourdomain.com'} />
+      <meta property="og:url" content={canonical || 'https://anasaltaf.dev'} />
       <meta property="og:type" content={ogType} />
       <meta property="og:site_name" content="Anas Altaf Portfolio" />
       <meta property="og:locale" content="en_US" />
@@ -124,7 +124,7 @@ export function ArticleSEOHead({ article, ...props }: { article: Record<string, 
       "name": "Anas Altaf Portfolio",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://yourdomain.com/logo.png"
+        "url": "https://anasaltaf.dev/logo.png"
       }
     }
   };
