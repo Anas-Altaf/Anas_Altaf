@@ -36,7 +36,7 @@ export function ProjectJsonLd({ project }: { project: Record<string, unknown> })
     "featureList": Array.isArray(project.technologies) ? project.technologies.join(", ") : "",
     "screenshot": Array.isArray(project.images) ? project.images[0] : "",
     "datePublished": project.date,
-    "url": `https://yourdomain.com/projects/${project.slug}`
+    "url": `https://anasaltaf.dev/projects/${project.slug}`
   };
 
   return <JsonLd data={projectSchema} />;
@@ -48,8 +48,8 @@ export function OrganizationJsonLd() {
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "Anas Altaf Development",
-    "url": "https://yourdomain.com",
-    "logo": "https://yourdomain.com/logo.png",
+    "url": "https://anasaltaf.dev",
+    "logo": "https://anasaltaf.dev/logo.png",
     "description": "Professional Flutter Developer & React Native Expert specializing in cross-platform mobile apps and AI-powered solutions",
     "founder": {
       "@type": "Person",
