@@ -26,7 +26,7 @@ export function ServicesGrid() {
               <MacWindowCard filename={service.filename} status="service">
                 {/* Icon + title */}
                 <div className="flex items-start gap-3 mb-3">
-                  <span className="text-2xl flex-shrink-0 mt-0.5">{service.icon}</span>
+                  <service.icon className="h-6 w-6 flex-shrink-0 mt-0.5" style={{ color: "var(--p-primary)" }} aria-hidden="true" />
                   <CardTitle>{service.title}</CardTitle>
                 </div>
                 {/* Description */}

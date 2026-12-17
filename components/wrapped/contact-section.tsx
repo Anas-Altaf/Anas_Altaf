@@ -2,7 +2,7 @@
 import React, { useState } from "react";
 import { motion } from "motion/react";
 import { SectionHeader } from "@/components/ui/section-header";
-import { Mail, FileText } from "lucide-react";
+import { Mail, FileText, Check, ArrowRight } from "lucide-react";
 // lucide-react v1 dropped brand icons; use the Tabler brand set, as the footer does.
 import { IconBrandGithub, IconBrandLinkedin } from "@tabler/icons-react";
 
@@ -113,7 +113,7 @@ export function ContactSection() {
                   backgroundColor: "color-mix(in srgb, var(--p-primary) 5%, transparent)",
                 }}
               >
-                <div className="text-5xl" style={{ color: "var(--p-primary)" }}>✓</div>
+                <Check className="h-12 w-12" style={{ color: "var(--p-primary)" }} aria-hidden="true" />
                 <p className="text-xl font-semibold" style={{ color: "var(--p-text)" }}>Message sent!</p>
                 <p className="text-base" style={{ color: "var(--p-muted)" }}>I'll get back to you shortly.</p>
                 <button
@@ -173,7 +173,7 @@ export function ContactSection() {
                   onMouseEnter={(e) => { (e.currentTarget as HTMLButtonElement).style.backgroundColor = "var(--p-hover)"; (e.currentTarget as HTMLButtonElement).style.color = "#000"; }}
                   onMouseLeave={(e) => { (e.currentTarget as HTMLButtonElement).style.backgroundColor = "var(--p-primary)"; (e.currentTarget as HTMLButtonElement).style.color = "#ffffff"; }}
                 >
-                  {status === "loading" ? "Sending..." : "Send Message →"}
+                  {status === "loading" ? "Sending..." : <span className="inline-flex items-center gap-2">Send Message <ArrowRight size={18} aria-hidden="true" /></span>}
                 </button>
               </form>
             )}

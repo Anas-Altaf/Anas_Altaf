@@ -1,5 +1,8 @@
+import type { LucideIcon } from "lucide-react";
+import { Award, Zap, ShieldCheck, Wrench } from "lucide-react";
+
 export interface Certification {
-  icon: string;
+  icon: LucideIcon;
   title: string;
   issuer: string;
 }
@@ -10,10 +13,10 @@ export interface SkillCategory {
 }
 
 export const certifications: Certification[] = [
-  { icon: "🏆", title: "Solutions Architect Professional", issuer: "Amazon Web Services" },
-  { icon: "⚡", title: "DevOps Engineer Professional", issuer: "Amazon Web Services" },
-  { icon: "🛡️", title: "Security Specialty", issuer: "Amazon Web Services" },
-  { icon: "🔧", title: "SysOps Administrator", issuer: "Amazon Web Services" },
+  { icon: Award, title: "Solutions Architect Professional", issuer: "Amazon Web Services" },
+  { icon: Zap, title: "DevOps Engineer Professional", issuer: "Amazon Web Services" },
+  { icon: ShieldCheck, title: "Security Specialty", issuer: "Amazon Web Services" },
+  { icon: Wrench, title: "SysOps Administrator", issuer: "Amazon Web Services" },
 ];
 
 export const skillCategories: SkillCategory[] = [

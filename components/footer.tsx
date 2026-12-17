@@ -1,6 +1,6 @@
 import React from "react";
 import { IconBrandGithub, IconBrandLinkedin } from "@tabler/icons-react";
-import { Mail } from "lucide-react";
+import { Mail, Heart } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -18,7 +18,7 @@ export default function Footer() {
           <div className="font-semibold font-mono mb-1" style={{ color: "var(--p-text)" }}>
             Anas Altaf
           </div>
-          <div className="text-sm">© 2025 — Built with ❤️ and Terraform</div>
+          <div className="text-sm flex items-center justify-center md:justify-start gap-1.5">© 2025 — Built with <Heart size={14} className="fill-current" style={{ color: "var(--p-primary)" }} aria-label="love" /> and Terraform</div>
         </div>
 
         {/* Center — nav */}

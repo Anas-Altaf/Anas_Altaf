@@ -31,7 +31,7 @@ export function SkillsSection() {
                   className="mac-card group rounded-lg p-4 flex items-start gap-3 transition-shadow duration-300"
                   style={{ backgroundColor: "var(--p-bg)" }}
                 >
-                  <span className="text-2xl flex-shrink-0 mt-0.5">{cert.icon}</span>
+                  <cert.icon className="h-6 w-6 flex-shrink-0 mt-0.5" style={{ color: "var(--p-primary)" }} aria-hidden="true" />
                   <div className="min-w-0">
                     <div
                       className="text-sm font-semibold leading-snug mb-1 transition-colors duration-300 group-hover:text-[var(--p-hover)]"
