@@ -1,5 +1,5 @@
 "use client";
-import { animate, motion } from "motion/react";
+import { animate, motion, type AnimationSequence } from "motion/react";
 import React, { useEffect, useState } from "react";
 import { cn } from "@/lib/utils";
 import { GoCopilot } from "react-icons/go";
@@ -66,8 +66,7 @@ const Skeleton = () => {
   ];
 
   useEffect(() => {
-    animate(sequence, {
-      // @ts-expect-error: Motion library types don't include repeat property
+    animate(sequence as AnimationSequence, {
       repeat: Infinity,
       repeatDelay: 1,
     });
